@@ -97858,54 +97858,5 @@
       "rank": 0
     }
   },
-  "pending": [
-    {
-      "code": "1820700",
-      "area": "鯖江市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-11-30T22:57:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1820700",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "1820900",
-      "area": "越前市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-11-30T22:57:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1820900",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "1838200",
-      "area": "池田町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-11-30T22:57:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1838200",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "1840400",
-      "area": "南越前町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-11-30T22:57:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1840400",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    }
-  ]
+  "pending": []
 }
