@@ -97924,42 +97924,5 @@
       "rank": 1
     }
   },
-  "pending": [
-    {
-      "code": "0220900",
-      "area": "つがる市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-05T15:46:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0220900",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "0232100",
-      "area": "鰺ヶ沢町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-05T15:46:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0232100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "0238700",
-      "area": "中泊町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-05T15:46:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0238700",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    }
-  ]
+  "pending": []
 }
