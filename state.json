@@ -98540,54 +98540,5 @@
       "rank": 0
     }
   },
-  "pending": [
-    {
-      "code": "4420100",
-      "area": "大分市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-12T10:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4420100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4421000",
-      "area": "杵築市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-12T10:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4421000",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4434100",
-      "area": "日出町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-12T10:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4434100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "3220100",
-      "area": "松江市",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-12T10:57:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    }
-  ]
+  "pending": []
 }
