@@ -98540,42 +98540,5 @@
       "rank": 0
     }
   },
-  "pending": [
-    {
-      "code": "1340100",
-      "area": "八丈町",
-      "name": "大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": true,
-      "issuedAt": "2026-12-14T04:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1340100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4220901",
-      "area": "下対馬",
-      "name": "暴風警報",
-      "level": "warning",
-      "phenomenon": "暴風",
-      "active": true,
-      "issuedAt": "2026-12-14T04:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4220901",
-      "rank": 0,
-      "notifyLevel": "warning"
-    },
-    {
-      "code": "4220902",
-      "area": "上対馬",
-      "name": "暴風警報",
-      "level": "warning",
-      "phenomenon": "暴風",
-      "active": true,
-      "issuedAt": "2026-12-14T04:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4220902",
-      "rank": 0,
-      "notifyLevel": "warning"
-    }
-  ]
+  "pending": []
 }
