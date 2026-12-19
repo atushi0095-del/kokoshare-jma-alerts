@@ -98551,54 +98551,5 @@
       "rank": 0
     }
   },
-  "pending": [
-    {
-      "code": "1340100",
-      "area": "八丈町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-20T01:58:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1340100",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4730600",
-      "area": "今帰仁村",
-      "name": "レベル２大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": true,
-      "issuedAt": "2026-12-20T02:22:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4730600",
-      "rank": 1,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4735900",
-      "area": "伊平屋村",
-      "name": "レベル２大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": true,
-      "issuedAt": "2026-12-20T02:22:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4735900",
-      "rank": 1,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4653500",
-      "area": "与論町",
-      "name": "大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": true,
-      "issuedAt": "2026-12-20T02:31:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4653500",
-      "rank": 0,
-      "notifyLevel": "advisory"
-    }
-  ]
+  "pending": []
 }
