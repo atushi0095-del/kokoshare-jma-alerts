@@ -98595,42 +98595,5 @@
       "rank": 0
     }
   },
-  "pending": [
-    {
-      "code": "0620300",
-      "area": "鶴岡市",
-      "name": "暴風警報",
-      "level": "warning",
-      "phenomenon": "暴風",
-      "active": false,
-      "issuedAt": "2026-12-21T15:41:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0620300",
-      "rank": 0,
-      "notifyLevel": "warning"
-    },
-    {
-      "code": "0620400",
-      "area": "酒田市",
-      "name": "暴風警報",
-      "level": "warning",
-      "phenomenon": "暴風",
-      "active": false,
-      "issuedAt": "2026-12-21T15:41:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0620400",
-      "rank": 0,
-      "notifyLevel": "warning"
-    },
-    {
-      "code": "0646100",
-      "area": "遊佐町",
-      "name": "暴風警報",
-      "level": "warning",
-      "phenomenon": "暴風",
-      "active": false,
-      "issuedAt": "2026-12-21T15:41:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0646100",
-      "rank": 0,
-      "notifyLevel": "warning"
-    }
-  ]
+  "pending": []
 }
