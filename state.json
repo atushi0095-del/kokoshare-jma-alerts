@@ -855,7 +855,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820500",
       "rank": 1
     },
@@ -910,7 +910,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822400",
       "rank": 1
     },
@@ -965,7 +965,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822600",
       "rank": 1
     },
@@ -2120,7 +2120,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320200",
       "rank": 1
     },
@@ -2175,7 +2175,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320400",
       "rank": 1
     },
@@ -2230,7 +2230,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320500",
       "rank": 1
     },
@@ -2285,7 +2285,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321100",
       "rank": 1
     },
@@ -2340,7 +2340,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321200",
       "rank": 1
     },
@@ -2395,7 +2395,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321600",
       "rank": 1
     },
@@ -2450,7 +2450,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3342300",
       "rank": 1
     },
@@ -2505,7 +2505,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3344500",
       "rank": 1
     },
@@ -2560,7 +2560,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3346100",
       "rank": 1
     },
@@ -2611,13 +2611,13 @@
     "3358600:大雪": {
       "code": "3358600",
       "area": "新庄村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3358600",
-      "rank": 0
+      "rank": 1
     },
     "3364300:大雨": {
       "code": "3364300",
@@ -2670,7 +2670,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3364300",
       "rank": 1
     },
@@ -3484,7 +3484,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220200",
       "rank": 0
     },
@@ -3539,7 +3539,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220400",
       "rank": 0
     },
@@ -3594,7 +3594,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220500",
       "rank": 0
     },
@@ -3649,7 +3649,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220700",
       "rank": 0
     },
@@ -3700,11 +3700,11 @@
     "3220900:大雪": {
       "code": "3220900",
       "area": "雲南市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220900",
       "rank": 0
     },
@@ -3755,11 +3755,11 @@
     "3234300:大雪": {
       "code": "3234300",
       "area": "奥出雲町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3234300",
       "rank": 0
     },
@@ -3810,11 +3810,11 @@
     "3238600:大雪": {
       "code": "3238600",
       "area": "飯南町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3238600",
       "rank": 0
     },
@@ -3869,7 +3869,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3244100",
       "rank": 0
     },
@@ -3924,7 +3924,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3244800",
       "rank": 0
     },
@@ -3979,7 +3979,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3244900",
       "rank": 0
     },
@@ -4034,7 +4034,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3250100",
       "rank": 0
     },
@@ -4089,7 +4089,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3250500",
       "rank": 0
     },
@@ -4144,7 +4144,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3252500",
       "rank": 0
     },
@@ -4199,7 +4199,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3252600",
       "rank": 0
     },
@@ -4254,7 +4254,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3252700",
       "rank": 0
     },
@@ -4309,7 +4309,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3252800",
       "rank": 0
     },
@@ -22492,7 +22492,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1220700",
       "rank": 1
     },
@@ -22503,7 +22503,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1220700",
       "rank": 1
     },
@@ -22514,7 +22514,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1220800",
       "rank": 1
     },
@@ -22525,7 +22525,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1220800",
       "rank": 1
     },
@@ -22536,7 +22536,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221000",
       "rank": 1
     },
@@ -22547,7 +22547,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221000",
       "rank": 1
     },
@@ -22558,7 +22558,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221100",
       "rank": 1
     },
@@ -22569,7 +22569,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221100",
       "rank": 1
     },
@@ -22580,7 +22580,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221200",
       "rank": 1
     },
@@ -22591,7 +22591,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221200",
       "rank": 1
     },
@@ -22602,7 +22602,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221300",
       "rank": 1
     },
@@ -22613,7 +22613,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221300",
       "rank": 1
     },
@@ -22668,7 +22668,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221700",
       "rank": 1
     },
@@ -22679,7 +22679,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1221700",
       "rank": 1
     },
@@ -22734,7 +22734,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222000",
       "rank": 1
     },
@@ -22745,7 +22745,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222000",
       "rank": 1
     },
@@ -22756,7 +22756,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222100",
       "rank": 1
     },
@@ -22767,7 +22767,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222100",
       "rank": 1
     },
@@ -22778,7 +22778,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222200",
       "rank": 1
     },
@@ -22789,7 +22789,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222200",
       "rank": 1
     },
@@ -22822,7 +22822,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222400",
       "rank": 1
     },
@@ -22833,7 +22833,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222400",
       "rank": 1
     },
@@ -22866,7 +22866,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222800",
       "rank": 1
     },
@@ -22877,7 +22877,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1222800",
       "rank": 1
     },
@@ -22888,7 +22888,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223000",
       "rank": 1
     },
@@ -22899,7 +22899,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223000",
       "rank": 1
     },
@@ -22910,7 +22910,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223100",
       "rank": 1
     },
@@ -22921,7 +22921,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223100",
       "rank": 1
     },
@@ -22932,7 +22932,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223200",
       "rank": 1
     },
@@ -22943,7 +22943,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223200",
       "rank": 1
     },
@@ -22954,7 +22954,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223300",
       "rank": 1
     },
@@ -22965,7 +22965,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223300",
       "rank": 1
     },
@@ -23020,7 +23020,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223600",
       "rank": 1
     },
@@ -23031,7 +23031,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1223600",
       "rank": 1
     },
@@ -23108,7 +23108,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1232200",
       "rank": 1
     },
@@ -23119,7 +23119,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1232200",
       "rank": 1
     },
@@ -23130,7 +23130,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1232900",
       "rank": 1
     },
@@ -23141,7 +23141,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1232900",
       "rank": 1
     },
@@ -23152,7 +23152,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234200",
       "rank": 1
     },
@@ -23163,7 +23163,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234200",
       "rank": 1
     },
@@ -23174,7 +23174,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234700",
       "rank": 1
     },
@@ -23185,7 +23185,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234700",
       "rank": 1
     },
@@ -23196,7 +23196,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234900",
       "rank": 1
     },
@@ -23207,7 +23207,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1234900",
       "rank": 1
     },
@@ -23240,7 +23240,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1240900",
       "rank": 1
     },
@@ -23251,7 +23251,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1240900",
       "rank": 1
     },
@@ -23306,7 +23306,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242200",
       "rank": 1
     },
@@ -23317,7 +23317,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242200",
       "rank": 1
     },
@@ -23372,7 +23372,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242600",
       "rank": 1
     },
@@ -23383,7 +23383,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242600",
       "rank": 1
     },
@@ -23394,7 +23394,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242700",
       "rank": 1
     },
@@ -23405,7 +23405,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T16:15:00+09:00",
+      "issuedAt": "2026-12-26T08:07:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1242700",
       "rank": 1
     },
@@ -27728,7 +27728,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-26T04:22:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134601",
       "rank": 1
     },
@@ -27739,7 +27739,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:22:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134601",
       "rank": 1
     },
@@ -27750,7 +27750,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-26T04:22:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134700",
       "rank": 1
     },
@@ -27761,7 +27761,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:22:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134700",
       "rank": 1
     },
@@ -27782,10 +27782,10 @@
       "name": "暴風雪警報",
       "level": "warning",
       "phenomenon": "暴風雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136700",
-      "rank": 0
+      "rank": 1
     },
     "0123301:暴風": {
       "code": "0123301",
@@ -31941,9 +31941,9 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0122300",
-      "rank": 0
+      "rank": 1
     },
     "0166100:暴風": {
       "code": "0166100",
@@ -41874,7 +41874,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0820100",
       "rank": 1
     },
@@ -41885,7 +41885,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0820100",
       "rank": 1
     },
@@ -42160,7 +42160,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0821200",
       "rank": 1
     },
@@ -42171,7 +42171,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0821200",
       "rank": 1
     },
@@ -42215,7 +42215,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0821600",
       "rank": 1
     },
@@ -42226,7 +42226,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0821600",
       "rank": 1
     },
@@ -42457,7 +42457,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0822500",
       "rank": 1
     },
@@ -42468,7 +42468,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0822500",
       "rank": 1
     },
@@ -42512,7 +42512,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0822600",
       "rank": 1
     },
@@ -42523,7 +42523,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0822600",
       "rank": 1
     },
@@ -42820,7 +42820,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0823600",
       "rank": 1
     },
@@ -42831,7 +42831,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0823600",
       "rank": 1
     },
@@ -42875,7 +42875,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0830200",
       "rank": 1
     },
@@ -42886,7 +42886,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0830200",
       "rank": 1
     },
@@ -42930,7 +42930,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0831000",
       "rank": 1
     },
@@ -42941,7 +42941,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0831000",
       "rank": 1
     },
@@ -42985,7 +42985,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0836400",
       "rank": 1
     },
@@ -42996,7 +42996,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-25T17:55:00+09:00",
+      "issuedAt": "2026-12-26T08:05:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0836400",
       "rank": 1
     },
@@ -47018,13 +47018,13 @@
     "0123600:大雪": {
       "code": "0123600",
       "area": "北斗市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123600",
-      "rank": 0
+      "rank": 1
     },
     "0133100:洪水": {
       "code": "0133100",
@@ -47043,10 +47043,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133100",
-      "rank": 0
+      "rank": 1
     },
     "0133200:洪水": {
       "code": "0133200",
@@ -47065,10 +47065,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133200",
-      "rank": 0
+      "rank": 1
     },
     "0133300:洪水": {
       "code": "0133300",
@@ -47087,10 +47087,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133300",
-      "rank": 0
+      "rank": 1
     },
     "0133400:洪水": {
       "code": "0133400",
@@ -47109,10 +47109,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133400",
-      "rank": 0
+      "rank": 1
     },
     "0133700:洪水": {
       "code": "0133700",
@@ -47128,13 +47128,13 @@
     "0133700:大雪": {
       "code": "0133700",
       "area": "七飯町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133700",
-      "rank": 0
+      "rank": 1
     },
     "0134601:洪水": {
       "code": "0134601",
@@ -47153,10 +47153,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134601",
-      "rank": 0
+      "rank": 1
     },
     "0134602:洪水": {
       "code": "0134602",
@@ -47197,10 +47197,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134602",
-      "rank": 0
+      "rank": 1
     },
     "0134700:洪水": {
       "code": "0134700",
@@ -47219,10 +47219,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134700",
-      "rank": 0
+      "rank": 1
     },
     "0136100:洪水": {
       "code": "0136100",
@@ -47263,10 +47263,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136100",
-      "rank": 0
+      "rank": 1
     },
     "0136200:洪水": {
       "code": "0136200",
@@ -47307,10 +47307,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136200",
-      "rank": 0
+      "rank": 1
     },
     "0136300:洪水": {
       "code": "0136300",
@@ -47351,10 +47351,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136300",
-      "rank": 0
+      "rank": 1
     },
     "0136400:洪水": {
       "code": "0136400",
@@ -47395,10 +47395,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136400",
-      "rank": 0
+      "rank": 1
     },
     "0136700:洪水": {
       "code": "0136700",
@@ -47418,7 +47418,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T00:33:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136700",
       "rank": 1
     },
@@ -47461,10 +47461,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0137000",
-      "rank": 0
+      "rank": 1
     },
     "0137100:洪水": {
       "code": "0137100",
@@ -47505,10 +47505,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0137100",
-      "rank": 0
+      "rank": 1
     },
     "0154600:暴風": {
       "code": "0154600",
@@ -48572,10 +48572,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123301",
-      "rank": 0
+      "rank": 1
     },
     "0123302:大雨": {
       "code": "0123302",
@@ -48605,10 +48605,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123302",
-      "rank": 0
+      "rank": 1
     },
     "0157100:大雨": {
       "code": "0157100",
@@ -48638,10 +48638,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157100",
-      "rank": 0
+      "rank": 1
     },
     "0157500:大雨": {
       "code": "0157500",
@@ -48671,10 +48671,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157500",
-      "rank": 0
+      "rank": 1
     },
     "0158400:大雨": {
       "code": "0158400",
@@ -48704,10 +48704,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158400",
-      "rank": 0
+      "rank": 1
     },
     "0158500:大雨": {
       "code": "0158500",
@@ -48759,10 +48759,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158500",
-      "rank": 0
+      "rank": 1
     },
     "0160101:大雨": {
       "code": "0160101",
@@ -48792,10 +48792,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160101",
-      "rank": 0
+      "rank": 1
     },
     "0160200:大雨": {
       "code": "0160200",
@@ -48825,10 +48825,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160200",
-      "rank": 0
+      "rank": 1
     },
     "0120602:大雨": {
       "code": "0120602",
@@ -48859,9 +48859,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120602",
-      "rank": 0
+      "rank": 1
     },
     "0166400:大雨": {
       "code": "0166400",
@@ -48892,9 +48892,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166400",
-      "rank": 0
+      "rank": 1
     },
     "0166500:大雨": {
       "code": "0166500",
@@ -48925,9 +48925,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166500",
-      "rank": 0
+      "rank": 1
     },
     "0166700:大雨": {
       "code": "0166700",
@@ -48958,9 +48958,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166700",
-      "rank": 0
+      "rank": 1
     },
     "0169100:大雨": {
       "code": "0169100",
@@ -48991,9 +48991,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0169100",
-      "rank": 0
+      "rank": 1
     },
     "0169200:大雨": {
       "code": "0169200",
@@ -49046,9 +49046,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0169200",
-      "rank": 0
+      "rank": 1
     },
     "0169300:大雨": {
       "code": "0169300",
@@ -49101,9 +49101,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0169300",
-      "rank": 0
+      "rank": 1
     },
     "0169400:大雨": {
       "code": "0169400",
@@ -49145,9 +49145,9 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0169400",
-      "rank": 0
+      "rank": 1
     },
     "0169400:大雪": {
       "code": "0169400",
@@ -49156,9 +49156,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0169400",
-      "rank": 0
+      "rank": 1
     },
     "0120700:大雨": {
       "code": "0120700",
@@ -49210,10 +49210,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120700",
-      "rank": 0
+      "rank": 1
     },
     "0163100:大雨": {
       "code": "0163100",
@@ -49265,10 +49265,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163100",
-      "rank": 0
+      "rank": 1
     },
     "0163200:大雨": {
       "code": "0163200",
@@ -49320,10 +49320,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163200",
-      "rank": 0
+      "rank": 1
     },
     "0163300:大雨": {
       "code": "0163300",
@@ -49375,10 +49375,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163300",
-      "rank": 0
+      "rank": 1
     },
     "0163400:大雨": {
       "code": "0163400",
@@ -49430,10 +49430,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163400",
-      "rank": 0
+      "rank": 1
     },
     "0163500:大雨": {
       "code": "0163500",
@@ -49485,10 +49485,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163500",
-      "rank": 0
+      "rank": 1
     },
     "0163600:大雨": {
       "code": "0163600",
@@ -49540,10 +49540,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163600",
-      "rank": 0
+      "rank": 1
     },
     "0163700:大雨": {
       "code": "0163700",
@@ -49595,10 +49595,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163700",
-      "rank": 0
+      "rank": 1
     },
     "0163800:大雨": {
       "code": "0163800",
@@ -49650,10 +49650,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163800",
-      "rank": 0
+      "rank": 1
     },
     "0163900:大雨": {
       "code": "0163900",
@@ -49705,10 +49705,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163900",
-      "rank": 0
+      "rank": 1
     },
     "0164300:大雨": {
       "code": "0164300",
@@ -49760,10 +49760,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164300",
-      "rank": 0
+      "rank": 1
     },
     "0164400:大雨": {
       "code": "0164400",
@@ -49815,10 +49815,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164400",
-      "rank": 0
+      "rank": 1
     },
     "0164600:大雨": {
       "code": "0164600",
@@ -49870,10 +49870,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164600",
-      "rank": 0
+      "rank": 1
     },
     "0164700:大雨": {
       "code": "0164700",
@@ -49925,10 +49925,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164700",
-      "rank": 0
+      "rank": 1
     },
     "0164800:大雨": {
       "code": "0164800",
@@ -49980,10 +49980,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164800",
-      "rank": 0
+      "rank": 1
     },
     "0110000:洪水": {
       "code": "0110000",
@@ -52562,11 +52562,11 @@
     "2810100:大雪": {
       "code": "2810100",
       "area": "神戸市東灘区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810100",
       "rank": 1
     },
@@ -52617,11 +52617,11 @@
     "2810200:大雪": {
       "code": "2810200",
       "area": "神戸市灘区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810200",
       "rank": 1
     },
@@ -52672,11 +52672,11 @@
     "2810500:大雪": {
       "code": "2810500",
       "area": "神戸市兵庫区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810500",
       "rank": 1
     },
@@ -52727,11 +52727,11 @@
     "2810600:大雪": {
       "code": "2810600",
       "area": "神戸市長田区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810600",
       "rank": 1
     },
@@ -52782,11 +52782,11 @@
     "2810700:大雪": {
       "code": "2810700",
       "area": "神戸市須磨区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810700",
       "rank": 1
     },
@@ -52837,11 +52837,11 @@
     "2810800:大雪": {
       "code": "2810800",
       "area": "神戸市垂水区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810800",
       "rank": 1
     },
@@ -52892,11 +52892,11 @@
     "2810900:大雪": {
       "code": "2810900",
       "area": "神戸市北区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810900",
       "rank": 1
     },
@@ -52947,11 +52947,11 @@
     "2811000:大雪": {
       "code": "2811000",
       "area": "神戸市中央区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2811000",
       "rank": 1
     },
@@ -53002,11 +53002,11 @@
     "2811100:大雪": {
       "code": "2811100",
       "area": "神戸市西区",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2811100",
       "rank": 1
     },
@@ -53061,7 +53061,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820200",
       "rank": 1
     },
@@ -53116,7 +53116,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820300",
       "rank": 1
     },
@@ -53167,11 +53167,11 @@
     "2820400:大雪": {
       "code": "2820400",
       "area": "西宮市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820400",
       "rank": 1
     },
@@ -53222,11 +53222,11 @@
     "2820600:大雪": {
       "code": "2820600",
       "area": "芦屋市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820600",
       "rank": 1
     },
@@ -53281,7 +53281,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820700",
       "rank": 1
     },
@@ -53336,7 +53336,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821000",
       "rank": 1
     },
@@ -53387,11 +53387,11 @@
     "2821400:大雪": {
       "code": "2821400",
       "area": "宝塚市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821400",
       "rank": 1
     },
@@ -53442,11 +53442,11 @@
     "2821500:大雪": {
       "code": "2821500",
       "area": "三木市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821500",
       "rank": 1
     },
@@ -53501,7 +53501,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821600",
       "rank": 1
     },
@@ -53552,11 +53552,11 @@
     "2821700:大雪": {
       "code": "2821700",
       "area": "川西市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821700",
       "rank": 1
     },
@@ -53611,7 +53611,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821800",
       "rank": 1
     },
@@ -53662,11 +53662,11 @@
     "2821900:大雪": {
       "code": "2821900",
       "area": "三田市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821900",
       "rank": 1
     },
@@ -53717,11 +53717,11 @@
     "2822000:大雪": {
       "code": "2822000",
       "area": "加西市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822000",
       "rank": 1
     },
@@ -53772,11 +53772,11 @@
     "2822800:大雪": {
       "code": "2822800",
       "area": "加東市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822800",
       "rank": 1
     },
@@ -53827,11 +53827,11 @@
     "2830100:大雪": {
       "code": "2830100",
       "area": "猪名川町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2830100",
       "rank": 1
     },
@@ -53886,7 +53886,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2838100",
       "rank": 1
     },
@@ -53941,7 +53941,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2838200",
       "rank": 1
     },
@@ -54425,7 +54425,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020111",
       "rank": 1
     },
@@ -54476,11 +54476,11 @@
     "2020112:大雪": {
       "code": "2020112",
       "area": "鬼無里戸隠",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020112",
       "rank": 0
     },
@@ -54535,7 +54535,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020700",
       "rank": 1
     },
@@ -54586,11 +54586,11 @@
     "2021100:大雪": {
       "code": "2021100",
       "area": "中野市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021100",
       "rank": 0
     },
@@ -54641,11 +54641,11 @@
     "2021200:大雪": {
       "code": "2021200",
       "area": "大町市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021200",
       "rank": 0
     },
@@ -54696,11 +54696,11 @@
     "2021300:大雪": {
       "code": "2021300",
       "area": "飯山市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021300",
       "rank": 0
     },
@@ -54755,7 +54755,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021800",
       "rank": 1
     },
@@ -54810,7 +54810,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048100",
       "rank": 1
     },
@@ -54865,7 +54865,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048200",
       "rank": 1
     },
@@ -54916,11 +54916,11 @@
     "2048500:大雪": {
       "code": "2048500",
       "area": "白馬村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048500",
       "rank": 0
     },
@@ -54971,11 +54971,11 @@
     "2048600:大雪": {
       "code": "2048600",
       "area": "小谷村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048600",
       "rank": 0
     },
@@ -55030,7 +55030,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2052100",
       "rank": 1
     },
@@ -55085,7 +55085,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2054100",
       "rank": 1
     },
@@ -55136,11 +55136,11 @@
     "2054300:大雪": {
       "code": "2054300",
       "area": "高山村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2054300",
       "rank": 0
     },
@@ -55191,11 +55191,11 @@
     "2056100:大雪": {
       "code": "2056100",
       "area": "山ノ内町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056100",
       "rank": 0
     },
@@ -55246,11 +55246,11 @@
     "2056200:大雪": {
       "code": "2056200",
       "area": "木島平村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056200",
       "rank": 0
     },
@@ -55301,11 +55301,11 @@
     "2056300:大雪": {
       "code": "2056300",
       "area": "野沢温泉村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056300",
       "rank": 0
     },
@@ -55356,11 +55356,11 @@
     "2058300:大雪": {
       "code": "2058300",
       "area": "信濃町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058300",
       "rank": 0
     },
@@ -55411,11 +55411,11 @@
     "2058800:大雪": {
       "code": "2058800",
       "area": "小川村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058800",
       "rank": 0
     },
@@ -55466,11 +55466,11 @@
     "2059000:大雪": {
       "code": "2059000",
       "area": "飯綱町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2059000",
       "rank": 0
     },
@@ -55521,11 +55521,11 @@
     "2060200:大雪": {
       "code": "2060200",
       "area": "栄村",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2060200",
       "rank": 0
     },
@@ -55609,11 +55609,11 @@
     "2820100:大雪": {
       "code": "2820100",
       "area": "姫路市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820100",
       "rank": 1
     },
@@ -55664,11 +55664,11 @@
     "2820800:大雪": {
       "code": "2820800",
       "area": "相生市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820800",
       "rank": 1
     },
@@ -55719,11 +55719,11 @@
     "2821200:大雪": {
       "code": "2821200",
       "area": "赤穂市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821200",
       "rank": 1
     },
@@ -55774,13 +55774,13 @@
     "2822700:大雪": {
       "code": "2822700",
       "area": "宍粟市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822700",
-      "rank": 0
+      "rank": 1
     },
     "2822900:大雨": {
       "code": "2822900",
@@ -55829,11 +55829,11 @@
     "2822900:大雪": {
       "code": "2822900",
       "area": "たつの市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822900",
       "rank": 1
     },
@@ -55884,11 +55884,11 @@
     "2844200:大雪": {
       "code": "2844200",
       "area": "市川町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844200",
       "rank": 1
     },
@@ -55939,11 +55939,11 @@
     "2844300:大雪": {
       "code": "2844300",
       "area": "福崎町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844300",
       "rank": 1
     },
@@ -55994,11 +55994,11 @@
     "2844600:大雪": {
       "code": "2844600",
       "area": "神河町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844600",
       "rank": 1
     },
@@ -56053,7 +56053,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2846400",
       "rank": 1
     },
@@ -56104,11 +56104,11 @@
     "2848100:大雪": {
       "code": "2848100",
       "area": "上郡町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2848100",
       "rank": 1
     },
@@ -56159,11 +56159,11 @@
     "2850100:大雪": {
       "code": "2850100",
       "area": "佐用町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2850100",
       "rank": 1
     },
@@ -58473,7 +58473,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020202",
       "rank": 1
     },
@@ -58528,7 +58528,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:47:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020300",
       "rank": 0
     },
@@ -58583,7 +58583,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020400",
       "rank": 1
     },
@@ -58638,7 +58638,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020500",
       "rank": 1
     },
@@ -58693,7 +58693,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020600",
       "rank": 1
     },
@@ -58748,7 +58748,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020800",
       "rank": 1
     },
@@ -58803,7 +58803,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020911",
       "rank": 1
     },
@@ -58858,7 +58858,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020912",
       "rank": 1
     },
@@ -58913,7 +58913,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021000",
       "rank": 1
     },
@@ -58968,7 +58968,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021400",
       "rank": 1
     },
@@ -59023,7 +59023,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021502",
       "rank": 1
     },
@@ -59078,7 +59078,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021700",
       "rank": 1
     },
@@ -59133,7 +59133,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021900",
       "rank": 1
     },
@@ -59188,7 +59188,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030300",
       "rank": 1
     },
@@ -59243,7 +59243,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030400",
       "rank": 1
     },
@@ -59298,7 +59298,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030500",
       "rank": 1
     },
@@ -59353,7 +59353,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030600",
       "rank": 1
     },
@@ -59408,7 +59408,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030700",
       "rank": 1
     },
@@ -59463,7 +59463,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2030900",
       "rank": 1
     },
@@ -59518,7 +59518,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2032100",
       "rank": 1
     },
@@ -59573,7 +59573,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2032300",
       "rank": 1
     },
@@ -59628,7 +59628,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2032400",
       "rank": 1
     },
@@ -59683,7 +59683,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2034900",
       "rank": 1
     },
@@ -59738,7 +59738,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2035000",
       "rank": 1
     },
@@ -59793,7 +59793,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2036100",
       "rank": 1
     },
@@ -59848,7 +59848,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2036200",
       "rank": 1
     },
@@ -59903,7 +59903,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2036300",
       "rank": 1
     },
@@ -59958,7 +59958,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038200",
       "rank": 1
     },
@@ -60013,7 +60013,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038300",
       "rank": 1
     },
@@ -60068,7 +60068,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038400",
       "rank": 1
     },
@@ -60123,7 +60123,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038500",
       "rank": 1
     },
@@ -60178,7 +60178,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038600",
       "rank": 1
     },
@@ -60233,7 +60233,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2038800",
       "rank": 1
     },
@@ -60288,7 +60288,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2040200",
       "rank": 1
     },
@@ -60343,7 +60343,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2040300",
       "rank": 1
     },
@@ -60398,7 +60398,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2040400",
       "rank": 1
     },
@@ -60453,7 +60453,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2040700",
       "rank": 1
     },
@@ -60508,7 +60508,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2040900",
       "rank": 1
     },
@@ -60563,7 +60563,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041000",
       "rank": 1
     },
@@ -60618,7 +60618,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041100",
       "rank": 1
     },
@@ -60673,7 +60673,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041200",
       "rank": 1
     },
@@ -60728,7 +60728,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041300",
       "rank": 1
     },
@@ -60783,7 +60783,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041400",
       "rank": 1
     },
@@ -60838,7 +60838,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041500",
       "rank": 1
     },
@@ -60893,7 +60893,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041600",
       "rank": 1
     },
@@ -60948,7 +60948,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2041700",
       "rank": 1
     },
@@ -61003,7 +61003,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2042200",
       "rank": 1
     },
@@ -61058,7 +61058,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2042300",
       "rank": 1
     },
@@ -61113,7 +61113,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2042500",
       "rank": 1
     },
@@ -61168,7 +61168,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2042900",
       "rank": 1
     },
@@ -61223,7 +61223,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2043000",
       "rank": 1
     },
@@ -61278,7 +61278,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2043200",
       "rank": 1
     },
@@ -61329,13 +61329,13 @@
     "2820900:大雪": {
       "code": "2820900",
       "area": "豊岡市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820900",
-      "rank": 0
+      "rank": 1
     },
     "2822200:大雨": {
       "code": "2822200",
@@ -61384,13 +61384,13 @@
     "2822200:大雪": {
       "code": "2822200",
       "area": "養父市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822200",
-      "rank": 0
+      "rank": 1
     },
     "2822500:大雨": {
       "code": "2822500",
@@ -61439,11 +61439,11 @@
     "2822500:大雪": {
       "code": "2822500",
       "area": "朝来市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822500",
       "rank": 1
     },
@@ -61494,13 +61494,13 @@
     "2858500:大雪": {
       "code": "2858500",
       "area": "香美町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858500",
-      "rank": 0
+      "rank": 1
     },
     "2858600:大雨": {
       "code": "2858600",
@@ -61549,13 +61549,13 @@
     "2858600:大雪": {
       "code": "2858600",
       "area": "新温泉町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858600",
-      "rank": 0
+      "rank": 1
     },
     "3940100:大雨": {
       "code": "3940100",
@@ -65237,10 +65237,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160102",
-      "rank": 0
+      "rank": 1
     },
     "0160400:大雨": {
       "code": "0160400",
@@ -65270,10 +65270,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160400",
-      "rank": 0
+      "rank": 1
     },
     "0160700:大雨": {
       "code": "0160700",
@@ -65325,10 +65325,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160700",
-      "rank": 0
+      "rank": 1
     },
     "0160800:大雨": {
       "code": "0160800",
@@ -65380,10 +65380,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160800",
-      "rank": 0
+      "rank": 1
     },
     "0160900:大雨": {
       "code": "0160900",
@@ -65435,10 +65435,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160900",
-      "rank": 0
+      "rank": 1
     },
     "0161000:大雨": {
       "code": "0161000",
@@ -65468,10 +65468,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0161000",
-      "rank": 0
+      "rank": 1
     },
     "4653300:大雨": {
       "code": "4653300",
@@ -66964,10 +66964,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120500",
-      "rank": 0
+      "rank": 1
     },
     "0121300:大雨": {
       "code": "0121300",
@@ -67019,10 +67019,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0121300",
-      "rank": 0
+      "rank": 1
     },
     "0123000:大雨": {
       "code": "0123000",
@@ -67074,10 +67074,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123000",
-      "rank": 0
+      "rank": 1
     },
     "0157800:大雨": {
       "code": "0157800",
@@ -67129,10 +67129,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157800",
-      "rank": 0
+      "rank": 1
     },
     "0158100:大雨": {
       "code": "0158100",
@@ -67184,10 +67184,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158100",
-      "rank": 0
+      "rank": 1
     },
     "0158600:大雨": {
       "code": "0158600",
@@ -67239,10 +67239,10 @@
       "name": "大雪注意報",
       "level": "advisory",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158600",
-      "rank": 0
+      "rank": 1
     },
     "4630400:洪水": {
       "code": "4630400",
@@ -67493,7 +67493,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020201",
       "rank": 1
     },
@@ -67548,7 +67548,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021501",
       "rank": 1
     },
@@ -67603,7 +67603,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2022000",
       "rank": 1
     },
@@ -67658,7 +67658,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2044600",
       "rank": 1
     },
@@ -67713,7 +67713,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2044800",
       "rank": 1
     },
@@ -67768,7 +67768,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2045000",
       "rank": 1
     },
@@ -67823,7 +67823,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2045100",
       "rank": 1
     },
@@ -67878,7 +67878,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:23:00+09:00",
+      "issuedAt": "2026-12-26T07:16:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2045200",
       "rank": 1
     },
@@ -67907,11 +67907,11 @@
     "2821300:大雪": {
       "code": "2821300",
       "area": "西脇市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821300",
       "rank": 1
     },
@@ -67940,11 +67940,11 @@
     "2822100:大雪": {
       "code": "2822100",
       "area": "丹波篠山市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822100",
       "rank": 1
     },
@@ -67973,11 +67973,11 @@
     "2822300:大雪": {
       "code": "2822300",
       "area": "丹波市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822300",
       "rank": 1
     },
@@ -68006,11 +68006,11 @@
     "2836500:大雪": {
       "code": "2836500",
       "area": "多可町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
-      "active": false,
-      "issuedAt": "2026-12-25T21:57:00+09:00",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2836500",
       "rank": 1
     },
@@ -70668,11 +70668,11 @@
     "3220600:大雪": {
       "code": "3220600",
       "area": "安来市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220600",
       "rank": 0
     },
@@ -76839,13 +76839,13 @@
     "0120601:大雪": {
       "code": "0120601",
       "area": "釧路市釧路",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120601",
-      "rank": 0
+      "rank": 1
     },
     "0120603:大雨": {
       "code": "0120603",
@@ -76872,13 +76872,13 @@
     "0120603:大雪": {
       "code": "0120603",
       "area": "釧路市音別",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120603",
-      "rank": 0
+      "rank": 1
     },
     "0122300:大雨": {
       "code": "0122300",
@@ -76909,9 +76909,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0122300",
-      "rank": 0
+      "rank": 1
     },
     "0166100:大雨": {
       "code": "0166100",
@@ -76938,13 +76938,13 @@
     "0166100:大雪": {
       "code": "0166100",
       "area": "釧路町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166100",
-      "rank": 0
+      "rank": 1
     },
     "0166200:大雨": {
       "code": "0166200",
@@ -76975,9 +76975,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166200",
-      "rank": 0
+      "rank": 1
     },
     "0166300:大雨": {
       "code": "0166300",
@@ -77008,9 +77008,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166300",
-      "rank": 0
+      "rank": 1
     },
     "0166800:大雨": {
       "code": "0166800",
@@ -77037,13 +77037,13 @@
     "0166800:大雪": {
       "code": "0166800",
       "area": "白糠町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "issuedAt": "2026-12-26T07:38:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166800",
-      "rank": 0
+      "rank": 1
     },
     "0151200:大雨": {
       "code": "0151200",
@@ -78346,13 +78346,13 @@
     "0120200:大雪": {
       "code": "0120200",
       "area": "函館市",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120200",
-      "rank": 0
+      "rank": 1
     },
     "0134300:洪水": {
       "code": "0134300",
@@ -78368,13 +78368,13 @@
     "0134300:大雪": {
       "code": "0134300",
       "area": "鹿部町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134300",
-      "rank": 0
+      "rank": 1
     },
     "0134500:洪水": {
       "code": "0134500",
@@ -78390,13 +78390,13 @@
     "0134500:大雪": {
       "code": "0134500",
       "area": "森町",
-      "name": "大雪警報",
-      "level": "warning",
+      "name": "大雪注意報",
+      "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:24:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134500",
-      "rank": 0
+      "rank": 1
     },
     "0130300:洪水": {
       "code": "0130300",
@@ -80227,11 +80227,11 @@
     "3220100:大雪": {
       "code": "3220100",
       "area": "松江市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220100",
       "rank": 0
     },
@@ -80260,11 +80260,11 @@
     "3220300:大雪": {
       "code": "3220300",
       "area": "出雲市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:06:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220300",
       "rank": 0
     },
@@ -81265,7 +81265,7 @@
       "level": "warning",
       "phenomenon": "暴風",
       "active": false,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320900",
       "rank": 0
     },
@@ -81276,7 +81276,7 @@
       "level": "warning",
       "phenomenon": "暴風雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320900",
       "rank": 0
     },
@@ -91935,7 +91935,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:22:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1020600",
       "rank": 0
     },
@@ -92320,7 +92320,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:22:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1044300",
       "rank": 0
     },
@@ -92375,7 +92375,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:22:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1044400",
       "rank": 0
     },
@@ -92485,7 +92485,7 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T07:22:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=1044900",
       "rank": 0
     },
@@ -96192,9 +96192,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320300",
-      "rank": 0
+      "rank": 1
     },
     "3320900:大雨": {
       "code": "3320900",
@@ -96203,7 +96203,7 @@
       "level": "warning",
       "phenomenon": "大雨",
       "active": false,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320900",
       "rank": 0
     },
@@ -96214,7 +96214,7 @@
       "level": "warning",
       "phenomenon": "洪水",
       "active": false,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320900",
       "rank": 0
     },
@@ -96225,9 +96225,9 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320900",
-      "rank": 0
+      "rank": 1
     },
     "3321000:大雨": {
       "code": "3321000",
@@ -96258,9 +96258,9 @@
       "level": "advisory",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321000",
-      "rank": 0
+      "rank": 1
     },
     "3321400:大雨": {
       "code": "3321400",
@@ -96287,13 +96287,13 @@
     "3321400:大雪": {
       "code": "3321400",
       "area": "真庭市",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321400",
-      "rank": 0
+      "rank": 1
     },
     "3321500:大雨": {
       "code": "3321500",
@@ -96324,7 +96324,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321500",
       "rank": 1
     },
@@ -96353,13 +96353,13 @@
     "3360600:大雪": {
       "code": "3360600",
       "area": "鏡野町",
-      "name": "大雪注意報",
-      "level": "advisory",
+      "name": "大雪警報",
+      "level": "warning",
       "phenomenon": "大雪",
       "active": true,
-      "issuedAt": "2026-12-26T04:58:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3360600",
-      "rank": 0
+      "rank": 1
     },
     "3362200:大雨": {
       "code": "3362200",
@@ -96390,7 +96390,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3362200",
       "rank": 1
     },
@@ -96423,7 +96423,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3362300",
       "rank": 1
     },
@@ -96456,7 +96456,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3366300",
       "rank": 1
     },
@@ -96489,7 +96489,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3366600",
       "rank": 1
     },
@@ -96742,7 +96742,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3310000",
       "rank": 1
     },
@@ -96797,7 +96797,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320700",
       "rank": 1
     },
@@ -96852,7 +96852,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3320800",
       "rank": 1
     },
@@ -96907,7 +96907,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321300",
       "rank": 1
     },
@@ -96962,7 +96962,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3334600",
       "rank": 1
     },
@@ -97017,7 +97017,7 @@
       "level": "warning",
       "phenomenon": "大雪",
       "active": false,
-      "issuedAt": "2026-12-25T21:19:00+09:00",
+      "issuedAt": "2026-12-26T08:12:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3368100",
       "rank": 1
     },
@@ -97885,10 +97885,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164100",
-      "rank": 0
+      "rank": 1
     },
     "0164200:大雪": {
       "code": "0164200",
@@ -97896,10 +97896,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164200",
-      "rank": 0
+      "rank": 1
     },
     "0164500:大雪": {
       "code": "0164500",
@@ -97907,10 +97907,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164500",
-      "rank": 0
+      "rank": 1
     },
     "0164900:大雪": {
       "code": "0164900",
@@ -97918,10 +97918,10 @@
       "name": "大雪警報",
       "level": "warning",
       "phenomenon": "大雪",
-      "active": true,
-      "issuedAt": "2026-12-26T04:57:00+09:00",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164900",
-      "rank": 0
+      "rank": 1
     },
     "2520102:洪水": {
       "code": "2520102",
@@ -98650,5 +98650,1914 @@
       "rank": 0
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "code": "3358600",
+      "area": "新庄村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3358600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3358600",
+      "area": "新庄村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3358600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3220900",
+      "area": "雲南市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220900",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3220900",
+      "area": "雲南市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220900",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3234300",
+      "area": "奥出雲町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3234300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3234300",
+      "area": "奥出雲町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3234300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3238600",
+      "area": "飯南町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3238600",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3238600",
+      "area": "飯南町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3238600",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0136700",
+      "area": "奥尻町",
+      "name": "暴風雪警報",
+      "level": "warning",
+      "phenomenon": "暴風雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136700",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0123600",
+      "area": "北斗市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0123600",
+      "area": "北斗市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0133100",
+      "area": "松前町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0133200",
+      "area": "福島町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0133300",
+      "area": "知内町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0133400",
+      "area": "木古内町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0133700",
+      "area": "七飯町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0133700",
+      "area": "七飯町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0133700",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0134601",
+      "area": "八雲町八雲",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134601",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0134602",
+      "area": "八雲町熊石",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134602",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0134700",
+      "area": "長万部町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0136100",
+      "area": "江差町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0136200",
+      "area": "上ノ国町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0136300",
+      "area": "厚沢部町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0136400",
+      "area": "乙部町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0136400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0137000",
+      "area": "今金町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0137000",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0137100",
+      "area": "せたな町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0137100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0123301",
+      "area": "伊達市伊達",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123301",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0123302",
+      "area": "伊達市大滝",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123302",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0157100",
+      "area": "豊浦町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0157500",
+      "area": "壮瞥町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0158400",
+      "area": "洞爺湖町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0158500",
+      "area": "安平町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160101",
+      "area": "日高町日高",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160101",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160200",
+      "area": "平取町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120700",
+      "area": "帯広市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120700",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163100",
+      "area": "音更町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163100",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163200",
+      "area": "士幌町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163200",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163300",
+      "area": "上士幌町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0163400",
+      "area": "鹿追町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0163500",
+      "area": "新得町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0163600",
+      "area": "清水町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163700",
+      "area": "芽室町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163700",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163800",
+      "area": "中札内村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163800",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0163900",
+      "area": "更別村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0163900",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164300",
+      "area": "幕別町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164300",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164400",
+      "area": "池田町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164400",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164600",
+      "area": "本別町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164700",
+      "area": "足寄町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0164800",
+      "area": "陸別町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810100",
+      "area": "神戸市東灘区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810200",
+      "area": "神戸市灘区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810500",
+      "area": "神戸市兵庫区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810600",
+      "area": "神戸市長田区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810700",
+      "area": "神戸市須磨区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810800",
+      "area": "神戸市垂水区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2810900",
+      "area": "神戸市北区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2810900",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2811000",
+      "area": "神戸市中央区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2811000",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2811100",
+      "area": "神戸市西区",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2811100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2820400",
+      "area": "西宮市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2820600",
+      "area": "芦屋市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821400",
+      "area": "宝塚市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821500",
+      "area": "三木市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821700",
+      "area": "川西市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821900",
+      "area": "三田市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821900",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822000",
+      "area": "加西市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822000",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822800",
+      "area": "加東市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2830100",
+      "area": "猪名川町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2830100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2020112",
+      "area": "鬼無里戸隠",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020112",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2020112",
+      "area": "鬼無里戸隠",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2020112",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2021100",
+      "area": "中野市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021100",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2021100",
+      "area": "中野市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021100",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2021200",
+      "area": "大町市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021200",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2021200",
+      "area": "大町市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021200",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2021300",
+      "area": "飯山市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2021300",
+      "area": "飯山市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2021300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2048500",
+      "area": "白馬村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048500",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2048500",
+      "area": "白馬村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048500",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2048600",
+      "area": "小谷村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048600",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2048600",
+      "area": "小谷村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2048600",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2054300",
+      "area": "高山村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2054300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2054300",
+      "area": "高山村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2054300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2056100",
+      "area": "山ノ内町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056100",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2056100",
+      "area": "山ノ内町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056100",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2056200",
+      "area": "木島平村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056200",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2056200",
+      "area": "木島平村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056200",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2056300",
+      "area": "野沢温泉村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2056300",
+      "area": "野沢温泉村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2056300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2058300",
+      "area": "信濃町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2058300",
+      "area": "信濃町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2058800",
+      "area": "小川村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058800",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2058800",
+      "area": "小川村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2058800",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2059000",
+      "area": "飯綱町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2059000",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2059000",
+      "area": "飯綱町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2059000",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2060200",
+      "area": "栄村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2060200",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2060200",
+      "area": "栄村",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:47:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2060200",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2820100",
+      "area": "姫路市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2820800",
+      "area": "相生市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821200",
+      "area": "赤穂市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822700",
+      "area": "宍粟市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822700",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2822700",
+      "area": "宍粟市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822900",
+      "area": "たつの市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822900",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2844200",
+      "area": "市川町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2844300",
+      "area": "福崎町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2844600",
+      "area": "神河町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2844600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2848100",
+      "area": "上郡町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2848100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2850100",
+      "area": "佐用町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2850100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2820900",
+      "area": "豊岡市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820900",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2820900",
+      "area": "豊岡市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2820900",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822200",
+      "area": "養父市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822200",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2822200",
+      "area": "養父市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822500",
+      "area": "朝来市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2858500",
+      "area": "香美町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858500",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2858500",
+      "area": "香美町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2858600",
+      "area": "新温泉町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "2858600",
+      "area": "新温泉町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2858600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160102",
+      "area": "日高町門別",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160102",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160400",
+      "area": "新冠町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160700",
+      "area": "浦河町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160700",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160800",
+      "area": "様似町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0160900",
+      "area": "えりも町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0160900",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0161000",
+      "area": "新ひだか町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0161000",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120500",
+      "area": "室蘭市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0121300",
+      "area": "苫小牧市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0121300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0123000",
+      "area": "登別市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0123000",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0157800",
+      "area": "白老町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0157800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0158100",
+      "area": "厚真町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0158600",
+      "area": "むかわ町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T08:29:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0158600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2821300",
+      "area": "西脇市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2821300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822100",
+      "area": "丹波篠山市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2822300",
+      "area": "丹波市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2822300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "2836500",
+      "area": "多可町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:10:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=2836500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3220600",
+      "area": "安来市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220600",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3220600",
+      "area": "安来市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220600",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120601",
+      "area": "釧路市釧路",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120601",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120601",
+      "area": "釧路市釧路",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120601",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0120603",
+      "area": "釧路市音別",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120603",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120603",
+      "area": "釧路市音別",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120603",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0166100",
+      "area": "釧路町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166100",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0166100",
+      "area": "釧路町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166100",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0166800",
+      "area": "白糠町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166800",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0166800",
+      "area": "白糠町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T07:38:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0166800",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0120200",
+      "area": "函館市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120200",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0120200",
+      "area": "函館市",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0120200",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0134300",
+      "area": "鹿部町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134300",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0134300",
+      "area": "鹿部町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134300",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0134500",
+      "area": "森町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134500",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0134500",
+      "area": "森町",
+      "name": "大雪注意報",
+      "level": "advisory",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:24:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0134500",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3220100",
+      "area": "松江市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220100",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3220100",
+      "area": "松江市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220100",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3220300",
+      "area": "出雲市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220300",
+      "rank": 0,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3220300",
+      "area": "出雲市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:06:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3220300",
+      "rank": 0,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3321400",
+      "area": "真庭市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321400",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3321400",
+      "area": "真庭市",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3321400",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "3360600",
+      "area": "鏡野町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3360600",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "3360600",
+      "area": "鏡野町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": true,
+      "issuedAt": "2026-12-26T08:12:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=3360600",
+      "rank": 1,
+      "notifyLevel": "advisory"
+    },
+    {
+      "code": "0164100",
+      "area": "大樹町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164100",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164200",
+      "area": "広尾町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164200",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164500",
+      "area": "豊頃町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164500",
+      "rank": 1,
+      "notifyLevel": "warning"
+    },
+    {
+      "code": "0164900",
+      "area": "浦幌町",
+      "name": "大雪警報",
+      "level": "warning",
+      "phenomenon": "大雪",
+      "active": false,
+      "issuedAt": "2026-12-26T07:09:00+09:00",
+      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=0164900",
+      "rank": 1,
+      "notifyLevel": "warning"
+    }
+  ]
 }
