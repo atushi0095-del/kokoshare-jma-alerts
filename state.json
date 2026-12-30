@@ -98661,42 +98661,5 @@
       "rank": 1
     }
   },
-  "pending": [
-    {
-      "code": "4653000",
-      "area": "徳之島町",
-      "name": "レベル２大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-31T03:00:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4653000",
-      "rank": 1,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4653100",
-      "area": "天城町",
-      "name": "レベル２大雨注意報",
-      "level": "advisory",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-31T03:00:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4653100",
-      "rank": 1,
-      "notifyLevel": "advisory"
-    },
-    {
-      "code": "4653200",
-      "area": "伊仙町",
-      "name": "大雨警報",
-      "level": "warning",
-      "phenomenon": "大雨",
-      "active": false,
-      "issuedAt": "2026-12-31T03:00:00+09:00",
-      "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4653200",
-      "rank": 1,
-      "notifyLevel": "advisory"
-    }
-  ]
+  "pending": []
 }
